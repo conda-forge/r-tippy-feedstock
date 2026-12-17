@@ -3,7 +3,7 @@
 
 package:
   name: r-tippy
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 96c9477de8092e9d43b92fa2d284b943e3b631448a8d7e79e9809eae0ed88901
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
